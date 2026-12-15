@@ -61,7 +61,7 @@ Plugin releases up to 0.3.0 skipped episode plays and a day's entries past the 3
 
 ## Development
 
-The plugin builds against the `silo-plugin-sdk` rating contract (v0.17.0).
+The plugin uses the rating contract introduced in `silo-plugin-sdk` v0.17.0. See [go.mod](go.mod) for the SDK version used to build it.
 
 ```bash
 make test
